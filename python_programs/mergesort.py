@@ -21,12 +21,3 @@ def mergesort(arr):
         right = mergesort(arr[middle:])
         return merge(left, right)
 
-"""
-Merge Sort
-
-Input:
-    arr: A list of ints
-
-Output:
-    The elements of arr in sorted order
-"""

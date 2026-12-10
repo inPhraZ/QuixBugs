@@ -18,13 +18,3 @@ def breadth_first_search(startnode, goalnode):
 
     return False
 
-"""
-Breadth-First Search
-
-Input:
-    startnode: A digraph node
-    goalnode: A digraph node
-
-Output:
-    Whether goalnode is reachable from startnode
-"""

@@ -10,20 +10,3 @@ def is_valid_parenthesization(parens):
 
     return True
 
-"""
-Nested Parens
-Input:
-    parens: A string of parentheses
-
-Precondition:
-    all(paren in '()' for paren in parens)
-
-Output:
-    Whether the parentheses are properly nested
-
-Examples:
-    >>> is_valid_parenthesization('((()()))()')
-    True
-    >>> is_valid_parenthesization(')()(')
-    False
-"""

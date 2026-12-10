@@ -5,13 +5,3 @@ def sieve(max):
             primes.append(n)
     return primes
 
-"""
-Sieve of Eratosthenes
-prime-sieve
-
-Input:
-    max: A positive int representing an upper bound.
-
-Output:
-    A list containing all primes up to and including max
-"""
