@@ -19,4 +19,3 @@ def shunting_yard(tokens):
         rpntokens.append(opstack.pop())
 
     return rpntokens
-

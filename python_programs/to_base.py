@@ -7,4 +7,3 @@ def to_base(num, b):
         num = num // b
         result = result + alphabet[i]
     return result
-

@@ -7,4 +7,3 @@ def max_sublist_sum(arr):
         max_so_far = max(max_so_far, max_ending_here)
 
     return max_so_far
-

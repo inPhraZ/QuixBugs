@@ -20,4 +20,3 @@ def rpn_eval(tokens):
             )
 
     return stack.pop()
-

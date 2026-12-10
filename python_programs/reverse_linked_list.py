@@ -5,4 +5,3 @@ def reverse_linked_list(node):
         node.successor = prevnode
         node = nextnode
     return prevnode
-

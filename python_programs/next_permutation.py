@@ -7,4 +7,3 @@ def next_permutation(perm):
                     next_perm[i], next_perm[j] = perm[j], perm[i]
                     next_perm[i + 1:] = reversed(next_perm[i + 1:])
                     return next_perm
-

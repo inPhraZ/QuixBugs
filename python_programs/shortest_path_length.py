@@ -42,4 +42,3 @@ def insert_or_update(node_heap, dist_node):
 
     heappush(node_heap, dist_node)
     return None
-

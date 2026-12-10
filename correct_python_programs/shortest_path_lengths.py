@@ -14,4 +14,3 @@ def shortest_path_lengths(n, length_by_edge):
                 )
 
     return length_by_path
-

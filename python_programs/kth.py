@@ -12,4 +12,3 @@ def kth(arr, k):
         return kth(above, k)
     else:
         return pivot
-

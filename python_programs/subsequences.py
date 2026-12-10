@@ -9,5 +9,3 @@ def subsequences(a, b, k):
         )
 
     return ret
-
-

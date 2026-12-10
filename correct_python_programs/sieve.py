@@ -4,4 +4,3 @@ def sieve(max):
         if all(n % p > 0 for p in primes):
             primes.append(n)
     return primes
-

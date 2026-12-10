@@ -6,4 +6,3 @@ def possible_change(coins, total):
 
     first, *rest = coins
     return possible_change(coins, total - first) + possible_change(rest, total)
-

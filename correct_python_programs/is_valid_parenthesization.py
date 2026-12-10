@@ -9,4 +9,3 @@ def is_valid_parenthesization(parens):
                 return False
 
     return depth == 0
-

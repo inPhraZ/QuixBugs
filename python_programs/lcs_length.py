@@ -9,4 +9,3 @@ def lcs_length(s, t):
                 dp[i, j] = dp[i - 1, j] + 1
 
     return max(dp.values()) if dp else 0
-

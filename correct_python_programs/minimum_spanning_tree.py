@@ -11,4 +11,3 @@ def minimum_spanning_tree(weight_by_edge):
                 group_by_node[node] = group_by_node[u]
 
     return mst_edges
-

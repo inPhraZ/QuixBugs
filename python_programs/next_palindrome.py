@@ -13,4 +13,3 @@ def next_palindrome(digit_list):
                 digit_list[low_mid] += 1
             return digit_list
     return [1] + (len(digit_list)) * [0] + [1]
-

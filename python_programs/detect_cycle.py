@@ -10,4 +10,3 @@ def detect_cycle(node):
 
         if hare is tortoise:
             return True
-

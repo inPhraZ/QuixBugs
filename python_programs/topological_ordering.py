@@ -7,4 +7,3 @@ def topological_ordering(nodes):
                 ordered_nodes.append(nextnode)
 
     return ordered_nodes
-

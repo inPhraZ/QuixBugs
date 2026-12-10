@@ -7,4 +7,3 @@ def get_factors(n):
             return [i] + get_factors(n // i)
 
     return [n]
-

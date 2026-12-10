@@ -5,4 +5,3 @@ def powerset(arr):
         return [[first] + subset for subset in rest_subsets]
     else:
         return [[]]
-

@@ -13,4 +13,3 @@ def lis(arr):
             longest = length + 1
 
     return longest
-

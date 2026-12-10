@@ -5,4 +5,3 @@ def flatten(arr):
                 yield y
         else:
             yield flatten(x)
-
