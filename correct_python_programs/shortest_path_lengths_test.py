@@ -1,12 +1,10 @@
 from .shortest_path_lengths import shortest_path_lengths
 
-
 """
 Test shortest path lengths
 """
 def main():
-    # Case 1: Basic graph input.
-    # Output:
+
     graph = {
         (0, 2): 3,
         (0, 5): 5,
@@ -21,8 +19,6 @@ def main():
         print(node_pairs, result[node_pairs], end=" ")
     print()
 
-    # Case 2: Linear graph input.
-    # Output:
     graph2 = {
         (0, 1): 3,
         (1, 2): 5,
@@ -34,8 +30,6 @@ def main():
         print(node_pairs, result[node_pairs], end=" ")
     print()
 
-    # Case 3: Disconnected graphs input.
-    # Output:
     graph3 = {
         (0, 1): 3,
         (2, 3): 5
@@ -45,7 +39,6 @@ def main():
         print(node_pairs, result[node_pairs], end=" ")
     print()
 
-    # Case 4: Strongly connected graph input.
     graph4 = {
         (0, 1): 3,
         (1, 2): 5,
@@ -55,7 +48,6 @@ def main():
     for node_pairs in result:
         print(node_pairs, result[node_pairs], end=" ")
     print()
-
 
 if __name__ == "__main__":
     main()

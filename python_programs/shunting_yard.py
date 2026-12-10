@@ -1,4 +1,3 @@
-
 def shunting_yard(tokens):
     precedence = {
         '+': 1,
@@ -21,11 +20,9 @@ def shunting_yard(tokens):
 
     return rpntokens
 
-
 """
 Infix to RPN Conversion
 shunting-yard
-
 
 Uses Dijkstra's shunting-yard algorithm to transform infix notation into equivalent Reverse Polish Notation.
 

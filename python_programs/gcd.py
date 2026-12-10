@@ -4,12 +4,10 @@ def gcd(a, b):
     else:
         return gcd(a % b, b)
 
-
 """
 Input:
     a: A nonnegative int
     b: A nonnegative int
-
 
 Greatest Common Divisor
 

@@ -1,4 +1,3 @@
-
 def lis(arr):
     ends = {}
     longest = 0
@@ -15,12 +14,9 @@ def lis(arr):
 
     return longest
 
-
-
 """
 Longest Increasing Subsequence
 longest-increasing-subsequence
-
 
 Input:
     arr: A sequence of ints

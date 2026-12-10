@@ -1,4 +1,3 @@
-
 def next_permutation(perm):
     for i in range(len(perm) - 2, -1, -1):
         if perm[i] < perm[i + 1]:

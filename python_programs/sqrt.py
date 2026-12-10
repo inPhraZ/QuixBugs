@@ -1,4 +1,3 @@
-
 def sqrt(x, epsilon):
     approx = x / 2
     while abs(x - approx) > epsilon:
@@ -9,7 +8,6 @@ def sqrt(x, epsilon):
 Square Root
 
 Newton-Raphson method implementation.
-
 
 Input:
     x: A float

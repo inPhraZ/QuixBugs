@@ -1,14 +1,11 @@
 from .node import Node
 from .topological_ordering import topological_ordering
 
-
 """
 Driver to test topological ordering
 """
 def main():
-    # Case 1: Wikipedia graph
-    # Output: 5 7 3 11 8 10 2 9
-    
+
     five = Node(5)
     seven = Node(7)
     three = Node(3)
@@ -35,10 +32,6 @@ def main():
         print(e)
     print()
 
-
-    # Case 2: GeekforGeeks example
-    # Output: 4 5 0 2 3 1
-
     five = Node(5)
     zero = Node(0)
     four = Node(4)
@@ -60,10 +53,6 @@ def main():
     except Exception as e:
         print(e)
     print()
-    
-
-    # Case 3: Cooking with InteractivePython
-    # Output:
 
     milk = Node("3/4 cup milk")
     egg = Node("1 egg")
@@ -94,7 +83,6 @@ def main():
     except Exception as e:
         print(e)
     print()
-
 
 if __name__ == "__main__":
     main()

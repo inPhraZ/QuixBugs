@@ -1,4 +1,3 @@
-
 def quicksort(arr):
     if not arr:
         return []

@@ -1,4 +1,3 @@
-
 def lis(arr):
     ends = {}
     longest = 0

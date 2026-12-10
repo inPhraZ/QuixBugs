@@ -1,4 +1,3 @@
-
 def is_valid_parenthesization(parens):
     depth = 0
     for paren in parens:
@@ -10,7 +9,6 @@ def is_valid_parenthesization(parens):
                 return False
 
     return True
-
 
 """
 Nested Parens

@@ -6,13 +6,10 @@ def flatten(arr):
         else:
             yield flatten(x)
 
-
-
 """
 Flatten
 
 Flattens a nested list data structure into a single list.
-
 
 Input:
     arr: A list

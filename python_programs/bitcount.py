@@ -1,4 +1,3 @@
-
 def bitcount(n):
     count = 0
     while n:
@@ -6,11 +5,9 @@ def bitcount(n):
         count += 1
     return count
 
-
 """
 Bitcount
 bitcount
-
 
 Input:
     n: a nonnegative int

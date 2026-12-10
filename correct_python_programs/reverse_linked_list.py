@@ -1,4 +1,3 @@
-
 def reverse_linked_list(node):
     prevnode = None
     while node:

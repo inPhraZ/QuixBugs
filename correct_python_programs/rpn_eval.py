@@ -1,4 +1,3 @@
-
 def rpn_eval(tokens):
     def op(symbol, a, b):
         return {

@@ -1,4 +1,3 @@
-
 def max_sublist_sum(arr):
     max_ending_here = 0
     max_so_far = 0
@@ -9,7 +8,6 @@ def max_sublist_sum(arr):
 
     return max_so_far
 
-
 """
 Max Sublist Sum
 max-sublist-sum
@@ -17,7 +15,6 @@ max-sublist-sum
 Efficient equivalent to max(sum(arr[i:j]) for 0 <= i <= j <= len(arr))
 
 Algorithm source: WordAligned.org by Thomas Guest
-
 
 Input:
     arr: A list of ints

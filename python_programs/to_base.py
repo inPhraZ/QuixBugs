@@ -1,4 +1,3 @@
-
 import string
 def to_base(num, b):
     result = ''
@@ -9,12 +8,9 @@ def to_base(num, b):
         result = result + alphabet[i]
     return result
 
-
-
 """
 Integer Base Conversion
 base-conversion
-
 
 Input:
     num: A base-10 integer to convert.

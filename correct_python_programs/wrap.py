@@ -1,4 +1,3 @@
-
 def wrap(text, cols):
     lines = []
     while len(text) > cols:

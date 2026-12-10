@@ -12,11 +12,8 @@ def longest_common_subsequence(a, b):
             key=len
         )
 
-
-
 """
 Longest Common Subsequence
-
 
 Calculates the longest subsequence common to the two input strings. (A subsequence is any sequence of letters in the same order
 they appear in the string, possibly skipping letters in between.)

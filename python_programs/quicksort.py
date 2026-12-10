@@ -10,7 +10,6 @@ def quicksort(arr):
 """
 QuickSort
 
-
 Input:
     arr: A list of ints
 

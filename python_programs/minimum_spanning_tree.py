@@ -1,4 +1,3 @@
-
 def minimum_spanning_tree(weight_by_edge):
     group_by_node = {}
     mst_edges = set()
@@ -13,12 +12,8 @@ def minimum_spanning_tree(weight_by_edge):
 
     return mst_edges
 
-
-
-
 """
 Minimum Spanning Tree
-
 
 Kruskal's algorithm implementation.
 

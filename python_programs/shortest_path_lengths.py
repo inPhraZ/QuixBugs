@@ -15,7 +15,6 @@ def shortest_path_lengths(n, length_by_edge):
 
     return length_by_path
 
-
 """
 All Shortest Paths
 floyd-warshall
@@ -23,8 +22,6 @@ floyd-warshall
 Floyd-Warshall algorithm implementation.
 
 Calculates the length of the shortest path connecting every ordered pair of nodes in a directed graph.
-
-
 
 Input:
     n: The number of nodes in the graph. The nodes are assumed to have ids 0..n-1

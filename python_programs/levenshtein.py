@@ -15,7 +15,6 @@ def levenshtein(source, target):
 """
 Levenshtein Distance
 
-
 Calculates the Levenshtein distance between two strings.  The Levenshtein distance is defined as the minimum amount of single-character edits (either removing a character, adding a character, or changing a character) necessary to transform a source string into a target string.
 
 Input:

@@ -16,11 +16,9 @@ def find_first_in_sorted(arr, x):
 
     return -1
 
-
 """
 Fancy Binary Search
 fancy-binsearch
-
 
 Input:
     arr: A sorted list of ints

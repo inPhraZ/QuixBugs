@@ -11,8 +11,6 @@ def detect_cycle(node):
         if hare is tortoise:
             return True
 
-
-
 """
 Linked List Cycle Detection
 tortoise-hare

@@ -1,4 +1,3 @@
-
 def get_factors(n):
     if n == 1:
         return []
@@ -9,10 +8,8 @@ def get_factors(n):
 
     return []
 
-
 """
 Prime Factorization
-
 
 Factors an int using naive trial division.
 

@@ -13,8 +13,6 @@ def kth(arr, k):
     else:
         return pivot
 
-
-
 """
 QuickSelect
 

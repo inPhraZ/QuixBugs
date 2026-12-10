@@ -6,7 +6,6 @@ def reverse_linked_list(node):
         node = nextnode
     return prevnode
 
-
 """
 Reverse Linked List
 

@@ -1,4 +1,3 @@
-
 def powerset(arr):
     if arr:
         first, *rest = arr

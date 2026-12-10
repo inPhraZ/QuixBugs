@@ -1,4 +1,3 @@
-
 import string
 def to_base(num, b):
     result = ''

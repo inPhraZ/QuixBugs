@@ -1,4 +1,3 @@
-
 def find_first_in_sorted(arr, x):
     lo = 0
     hi = len(arr)

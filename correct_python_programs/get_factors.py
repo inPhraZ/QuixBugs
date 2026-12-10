@@ -1,4 +1,3 @@
-
 def get_factors(n):
     if n == 1:
         return []

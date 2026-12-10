@@ -1,4 +1,3 @@
-
 def pascal(n):
     rows = [[1]]
     for r in range(1, n):
@@ -11,12 +10,9 @@ def pascal(n):
 
     return rows
 
-
 """
 Pascal's Triangle
 pascal
-
-
 
 Input:
     n: The number of rows to return
